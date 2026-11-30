@@ -17,7 +17,7 @@ Modifier: `TAB`
 
 #### Applications
  - `h` - Arc
- - `t` - iTerm
+ - `t` - Ghostty
  - `v` - VS Code
 
 ### Herdr

@@ -287,7 +287,7 @@ function launchBrowser()
 end
 
 local modal = hs.hotkey.modal.new()
-binder(nil, "t", function() hs.application.launchOrFocus("iTerm") end, modal)
+binder(nil, "t", function() hs.application.launchOrFocus("Ghostty") end, modal)
 binder(nil, "h", function() launchBrowser() end, modal)
 binder(nil, "v", function() hs.application.launchOrFocus("Cursor") end, modal)
 binder(nil, "s", function() hs.application.launchOrFocus("Slack") end, modal)
