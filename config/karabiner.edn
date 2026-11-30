@@ -16,6 +16,7 @@
   :applications {
     :arc ["company\\.thebrowser\\.Browser$"]
     :chrome ["com\\.google\\.Chrome"]
+    :firefox ["org\\.mozilla\\.firefox"]
     :island ["io\\.island\\.Island"]
     :messages ["com\\.apple\\.MobileSMS"]
     :notion ["notion\\.id"]
@@ -93,6 +94,20 @@
     :chrome_tab_back { :key :hyphen :modi :command_shift }
     :chrome_tab_forward { :key :equal_sign :modi :command_shift }
     :chrome_password { :key :a :modi :command_shift }
+
+    :firefox_history_back { :key :left_arrow :modi :left_command }
+    :firefox_history_forward { :key :right_arrow :modi :left_command }
+    :firefox_open { :key :k :modi :left_command }
+    :firefox_open_undo { :key :k :modi :command_shift }
+    ;; command + shift + s: "Add Split View" in about:keyboard (firefox/customKeys.json)
+    :firefox_split { :key :semicolon :modi :command_shift }
+    ;; shift + f6: Firefox's built-in focus toggle between split panes
+    :firefox_split_back { :key :f6 :modi :left_shift }
+    :firefox_split_forward { :key :f6 :modi :left_shift }
+    ;; command + w: close the focused pane's tab
+    :firefox_split_close { :key :comma :modi :left_command }
+    :firefox_tab_back { :key :hyphen :modi :command_shift }
+    :firefox_tab_forward { :key :equal_sign :modi :command_shift }
 
     :island_drawer_left { :key :semicolon :modi :left_command }
     :island_history_back { :key :left_arrow :modi :left_command }
@@ -185,6 +200,16 @@
     {:des "chrome split_close" :rules [[:split_close :chrome_split_close :chrome]]}
     {:des "chrome tab_back" :rules [[:tab_back :chrome_tab_back :chrome]]}
     {:des "chrome tab_forward" :rules [[:tab_forward :chrome_tab_forward :chrome]]}
+    {:des "firefox history_back" :rules [[:history_back :firefox_history_back :firefox]]}
+    {:des "firefox history_forward" :rules [[:history_forward :firefox_history_forward :firefox]]}
+    {:des "firefox open" :rules [[:open :firefox_open :firefox]]}
+    {:des "firefox open_undo" :rules [[:open_undo :firefox_open_undo :firefox]]}
+    {:des "firefox split" :rules [[:split :firefox_split :firefox]]}
+    {:des "firefox split_back" :rules [[:split_back :firefox_split_back :firefox]]}
+    {:des "firefox split_forward" :rules [[:split_forward :firefox_split_forward :firefox]]}
+    {:des "firefox split_close" :rules [[:split_close :firefox_split_close :firefox]]}
+    {:des "firefox tab_back" :rules [[:tab_back :firefox_tab_back :firefox]]}
+    {:des "firefox tab_forward" :rules [[:tab_forward :firefox_tab_forward :firefox]]}
     {:des "island drawer_left" :rules [[:drawer_left :island_drawer_left :island]]}
     {:des "island history_back" :rules [[:history_back :island_history_back :island]]}
     {:des "island history_forward" :rules [[:history_forward :island_history_forward :island]]}
