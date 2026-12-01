@@ -278,12 +278,7 @@ modifier = hs.hotkey.bind({}, "tab",
 local Size = require "size"
 
 function launchBrowser()
-  local host = hs.host.localizedName()
-  if host == "C-HG7W9LQ32F" then
-    hs.application.launchOrFocus("Google Chrome")
-  else
-    hs.application.launchOrFocus("Arc")
-  end
+  hs.application.launchOrFocus("Google Chrome")
 end
 
 local modal = hs.hotkey.modal.new()
