@@ -20,5 +20,6 @@ bash $HOME/.dots/install/ohmyzsh.sh
 bash $HOME/.dots/install/vim.sh
 bash $HOME/.dots/install/vscode.sh
 bash $HOME/.dots/install/firefox.sh
+bash $HOME/.dots/install/alfred.sh
 
 defaults write -g ApplePressAndHoldEnabled -bool false
