@@ -87,7 +87,8 @@
     :chrome_history_forward { :key :right_arrow :modi :left_command }
     :chrome_open { :key :k :modi :left_command }
     :chrome_open_undo { :key :k :modi :command_shift }
-    :chrome_split { :key :close_bracket :modi :control_shift }
+    ;; command + option + l: Chrome's built-in "new split view" shortcut
+    :chrome_split { :key :l :modi :command_option }
     :chrome_split_back { :key :open_bracket :modi :control_shift }
     :chrome_split_forward { :key :open_bracket :modi :control_shift }
     :chrome_split_close { :key :w :modi :left_command }
