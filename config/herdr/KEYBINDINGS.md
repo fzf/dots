@@ -1,6 +1,6 @@
 # herdr keybindings (tmux-matched, Dvorak d/h/t/n)
 
-Prefix: **ctrl+space**  (tmux prefix stays Escape; press Esc Esc to send a real Esc through tmux)
+Prefix: **Esc**  (press Esc Esc to send a real Esc to the pane; same prefix as tmux, so do not nest herdr in tmux)
 `prefix+?` shows every live binding. `/` filters that list.
 
 Chain in use: iTerm -> tmux (laptop) -> ssh fzf-mini -> herdr -> agents

@@ -4,10 +4,9 @@
 onboarding = false
 
 [keys]
-# tmux uses Escape as prefix. Not used here: herdr would swallow the Esc that
-# Claude Code needs to interrupt, and the outer tmux already eats a single Esc.
-# ctrl+space is unbound in tmux.conf, so it passes straight through to herdr.
-prefix = "ctrl+space"
+# Escape, same as tmux. Press Esc Esc to send a real Esc to the pane (e.g. to
+# interrupt Claude Code). Don't run herdr inside tmux: tmux would take Esc first.
+prefix = "esc"
 
 # --- splits (tmux: prefix s = side by side, prefix w = stacked) ---
 split_vertical   = "prefix+s"

@@ -21,7 +21,7 @@ Modifier: `TAB`
  - `v` - VS Code
 
 ### Herdr
-Prefix: `CTRL+SPACE`
+Prefix: `ESC` (`ESC ESC` sends a literal Esc)
 
 Keys mirror the tmux config on the Dvorak home row (`d`/`h`/`t`/`n`). Full tmux-matched cheat sheet: `config/herdr/KEYBINDINGS.md`. After editing `config/herdr/config.toml`, run `herdr config check` then `herdr server reload-config`.
 
